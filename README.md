@@ -36,14 +36,45 @@ SafeSurf is designed for anyone who wants to browse the internet with greater co
 
 ## Installation
 
-To get started with SafeSurf, clone the repository and install the required dependencies.
+To get started with SafeSurf, follow these steps to clone the repository and install the required dependencies.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/shreyassindhur/SafeSurf.git
 cd SafeSurf
-pip install -r requirements.txt
-streamlit run streamlit_app.py
 ```
+
+### 2. Create and Activate a Virtual Environment
+
+**Windows:**
+```cmd
+py -3.12 -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the Application
+
+```bash
+python -m streamlit run streamlit_app.py
+```
+
+### Access the Application
+
+Once launched, open the local URL displayed in your terminal to access SafeSurf.
 
 ---
 
